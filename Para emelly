@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Carta para Emelly</title>
+  <style>
+    body {
+      font-family: 'Arial', sans-serif;
+      margin: 0;
+      padding: 0;
+      overflow: hidden;
+      background-color: #f0f0f0;
+    }
+    .slide {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background-size: cover;
+      background-position: center;
+      opacity: 0;
+      animation: fadeIn 10s infinite;
+    }
+    .slide:nth-child(1) {
+      background-image: url('https://cdn.pixabay.com/photo/2017/08/30/01/04/cat-2695567_960_720.png');
+      animation-delay: 0s;
+    }
+    .slide:nth-child(2) {
+      background-image: url('https://cdn.pixabay.com/photo/2017/08/30/01/04/cat-2695566_960_720.png');
+      animation-delay: 3.33s;
+    }
+    .slide:nth-child(3) {
+      background-image: url('https://cdn.pixabay.com/photo/2017/08/30/01/04/cat-2695568_960_720.png');
+      animation-delay: 6.66s;
+    }
+    @keyframes fadeIn {
+      0% { opacity: 0; }
+      33% { opacity: 1; }
+      66% { opacity: 1; }
+      100% { opacity: 0; }
+    }
+    .content {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      text-align: center;
+      color: white;
+      z-index: 10;
+      width: 80%;
+    }
+    h1 {
+      font-size: 3em;
+      margin: 0;
+      animation: fadeInText 10s infinite;
+    }
+    p {
+      font-size: 1.5em;
+      margin-top: 20px;
+      animation: fadeInText 10s infinite;
+      animation-delay: 5s;
+    }
+    @keyframes fadeInText {
+      0% { opacity: 0; }
+      33% { opacity: 1; }
+      66% { opacity: 1; }
+      100% { opacity: 0; }
+    }
+    audio {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      z-index: 5;
+    }
+  </style>
+</head>
+<body>
+  <audio autoplay loop>
+    <source src="https://www.bensound.com/bensound-music/bensound-space.mp3" type="audio/mp3">
+    Seu navegador não suporta o elemento de áudio.
+  </audio>
+  <div class="slide"></div>
+  <div class="slide"></div>
+  <div class="slide"></div>
+  <div class="content">
+    <h1>Para Emelly</h1>
+    <p>Seis anos se passaram desde que nossos caminhos se cruzaram, e cada momento ao seu lado tem sido uma jornada inesquecível. Cada sorriso, cada olhar, cada gesto de carinho... tudo contribuiu para a construção de uma história que é só nossa.</p>
+    <p>Você é minha companheira, minha amiga, minha confidente. Juntos, enfrentamos desafios, celebramos conquistas e aprendemos com cada experiência. O amor que compartilhamos é a base sólida sobre a qual construímos nossos sonhos e planos para o futuro.</p>
+    <p>Em cada detalhe do nosso relacionamento, vejo o reflexo do quanto somos importantes um para o outro. E é com todo o meu coração que te agradeço por ser quem você é e por estar ao meu lado.</p>
+    <p>Que venham muitos mais anos de amor, risos e felicidade. Te amo, Emelly.</p>
+  </div>
+</body>
+</html>
